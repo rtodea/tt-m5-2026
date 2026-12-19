@@ -15,8 +15,10 @@ text.
 | 21 nov. 2026 | **lipsește** | `21.11.2026.pdf` | — |
 | 28 nov. 2026 | `lectie-2026-11-28.pdf` (8 p.) | `28.11.2026.pdf` | metoda comparației, metoda mersului invers |
 | 5 dec. 2026 | `lectie-2026-12-05.pdf` (8 p.) | `04.12.2026.pdf` | metoda falsei ipoteze, puteri și pătrate perfecte |
+| 13 dec. 2026 | `lectie-2026-12-13.pdf` (6 p.), transcris în `lectie-2026-12-13.md` | `13.12.2026.pdf` | calcul cu puteri, șiruri și suma lui Gauss, ultima cifră |
 
 PDF-ul ședinței din 5 decembrie poartă în WhatsApp data de 4; ședința a fost sâmbătă, 5.
+Ședința din 13 decembrie s-a ținut duminică, pe alt link de Meet.
 
 ### 14 noiembrie — `lectie-2026-11-14.pdf`
 
@@ -61,6 +63,20 @@ Tomas a lipsit de la această ședință.
 - p. 7–8 — OLM Giurgiu, 14 feb. 2026, subiectul 1: n = 2026 + 2 + 4 + … + 4050 = 2026²;
   2025² = 1013 + 1014 + … + 3037.
 
+### 13 decembrie — `lectie-2026-12-13.pdf`
+
+Tomas a lipsit de la această ședință. Enunțurile și câteva idei de rezolvare sunt transcrise în
+`lectie-2026-12-13.md`.
+
+- p. 1 — OLM Bistrița-Năsăud, 21 feb. 2026, problema 1: calcul cu puteri (A = 4, B = 100) și
+  (A · B)ⁿ pătrat perfect.
+- p. 2 — aceeași olimpiadă, problema 2: șirul 3, 7, 11, 15, … — al zecelea termen (39), suma
+  primilor 100 de termeni (20 100), 2025 nu este termen.
+- p. 3–4 — OLM Dolj, 2026, subiectul 1: șirul 6, 11, 16, 21, 26, … — 2026 este pe poziția 405;
+  cuburile perfecte din șir (216 și 1331); suma primilor 20 de termeni de pe poziții impare (2020).
+- p. 5–6 — OLM Dolj, 2026, subiectul 2: A = 1 + 7 + 7² + … + 7²⁰²⁴ are ultimele două cifre 01;
+  B = 7 + 7² + … + 7²⁰²⁴ + 9ⁿ + 4ⁿ⁺² nu este pătrat perfect (ultima cifră 3 sau 7).
+
 ## Ce lipsește
 
 `21.11.2026.pdf` (40,7 MB, trimis pe 22 noiembrie) nu mai poate fi descărcat: serverul WhatsApp
@@ -76,7 +92,8 @@ Editura Paralela 45. Cartea e în `../culegeri/matematica-de-excelenta-clasa-a-v
 ## Linkuri trimise în grup
 
 - https://ssmr.ro/onm2026 — „un link util”, 21 noiembrie.
-- https://meet.google.com/vrj-ughy-ttm — camera de Meet, aceeași la fiecare ședință.
+- https://meet.google.com/vrj-ughy-ttm — camera de Meet a ședințelor de sâmbătă.
+- https://meet.google.com/fwu-xqek-viu — linkul de Meet pentru ședința din 13 decembrie.
 
 ## Alte materiale din acest folder
 
