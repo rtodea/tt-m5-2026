@@ -17,9 +17,15 @@ PDF.
 | 28 nov. 2026 | `lectie-2026-11-28.pdf` (8 p.) | [lectie-2026-11-28.md](lectie-2026-11-28.md) | `28.11.2026.pdf` | metoda comparației, metoda mersului invers |
 | 5 dec. 2026 | `lectie-2026-12-05.pdf` (8 p.) | [lectie-2026-12-05.md](lectie-2026-12-05.md) | `04.12.2026.pdf` | metoda falsei ipoteze, puteri și pătrate perfecte |
 | 13 dec. 2026 | `lectie-2026-12-13.pdf` (6 p.) | [lectie-2026-12-13.md](lectie-2026-12-13.md) | `13.12.2026.pdf` | calcul cu puteri, șiruri și suma lui Gauss, ultima cifră |
+| 19 dec. 2026 | `lectie-2026-12-19.pdf` (8 p.) | [lectie-2026-12-19.md](lectie-2026-12-19.md) | `19.12.2026.pdf` | ultima cifră a unei puteri, pătrate și cuburi perfecte |
 
 PDF-ul ședinței din 5 decembrie poartă în WhatsApp data de 4; ședința a fost sâmbătă, 5.
-Ședința din 13 decembrie s-a ținut duminică, pe alt link de Meet.
+Ședința din 13 decembrie s-a ținut duminică, pe alt link de Meet. PDF-ul ședinței din 19 decembrie
+a fost generat în aceeași zi, la ora 18:15, dar trimis în grup abia pe 23 decembrie.
+
+Primele cinci ședințe au pornit din culegerea Paralela 45. **Din 19 decembrie, sursa sunt numai
+subiecte de la etapa locală a ONM**, din alte județe — antrenament pe subiecte reale, cu locala
+din februarie la șase săptămâni distanță.
 
 ### 14 noiembrie — `lectie-2026-11-14.pdf`
 
@@ -79,6 +85,25 @@ Tomas a lipsit de la această ședință. Enunțurile și câteva idei de rezolv
   cuburile perfecte din șir (216 și 1331); suma primilor 20 de termeni de pe poziții impare (2020).
 - p. 5–6 — OLM Dolj, 2026, subiectul 2: A = 1 + 7 + 7² + … + 7²⁰²⁴ are ultimele două cifre 01;
   B = 7 + 7² + … + 7²⁰²⁴ + 9ⁿ + 4ⁿ⁺² nu este pătrat perfect (ultima cifră 3 sau 7).
+
+### 19 decembrie — `lectie-2026-12-19.pdf`
+
+Toată ședința se sprijină pe tabelele ultimei cifre a unei puteri, notată $u(n)$, cu ciclu de 4,
+și pe lista cifrelor în care se poate termina un pătrat perfect (0, 1, 4, 5, 6, 9).
+
+- p. 1–2 — OLM Satu Mare, 14 feb. 2026, problema 1: $x = 2^{90}$ și $y = 3^{60}$, comparate prin
+  exponent comun 30 ($8^{30} < 9^{30}$); apoi $u(3x + y) = 3$, deci $3x + y$ nu e pătrat perfect.
+  Enunțul conține turnul $3^{2^2}$ — de citit de sus în jos.
+- p. 3–4 — OLM Mehedinți, 30 ian. 2026, subiectul 2: $x = 5^6$ obținut prin factor comun repetat,
+  deci și pătrat, și cub perfect; apoi $y = 3$ și compararea lui $x^{11} = 15\,625^{11}$ cu
+  $2^{154} = 16\,384^{11}$.
+- p. 5–7 — același set, subiectul 3: $u(2027^{2028}) = 1$; ecuația
+  $2025^x + 2026x = 2027^{2028}x + 1$, rezolvată prin eliminare — întâi paritatea, apoi ultima
+  cifră a lui $x$ — cu **singura soluție $x = 0$**. Cazurile $u(x) = 6$ și $u(x) = 8$ au rămas
+  nelucrate pe tablă, cu mențiunea „se analizează la fel”.
+- p. 8 — OLM Bacău, 8 feb. 2025, subiectul IV: $9^{2023} - 2 \cdot 243^{809} + 24 \cdot 81^{1011}
+  = 3^{4047} = \left(3^{1349}\right)^3$; împărțirea lui $27^{1349}$ la $3^{2025} - 2$ dă câtul
+  $3^{2022}$ și restul $2 \cdot 3^{2022}$, cu verificarea că restul e mai mic decât împărțitorul.
 
 ## Ce lipsește
 
